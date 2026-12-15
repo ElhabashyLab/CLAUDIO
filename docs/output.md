@@ -42,4 +42,4 @@ The final output includes an assigned cross-link type field; the Module 04 sourc
 
 ## Full-pipeline output
 
-The full-pipeline implementation checks for Module 01 `.sqcs`, Module 03 `.sqcs_ops.csv`, and Module 02 `.sqcs_structdi.csv` outputs before proceeding. Module 04 then creates the integrated final result. The root README describes the final CSV as a summary of the stage-level CSV outputs.
+The full-pipeline implementation checks for Module 01 `.sqcs`, Module 03 `.sqcs_ops.csv`, and Module 02 `.sqcs_structdi.csv` outputs before proceeding. Module 04 then creates the integrated final result. 
